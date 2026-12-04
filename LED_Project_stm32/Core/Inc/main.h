@@ -57,6 +57,16 @@ void Error_Handler(void);
 /* USER CODE END EFP */
 
 /* Private defines -----------------------------------------------------------*/
+#define MCU_GPIO_EN_Pin GPIO_PIN_8
+#define MCU_GPIO_EN_GPIO_Port GPIOA
+#define MCU_GPIO_TX_Pin GPIO_PIN_9
+#define MCU_GPIO_TX_GPIO_Port GPIOA
+#define MCU_GPIO_RX_Pin GPIO_PIN_10
+#define MCU_GPIO_RX_GPIO_Port GPIOA
+#define LED2_Pin GPIO_PIN_8
+#define LED2_GPIO_Port GPIOB
+#define LED3_Pin GPIO_PIN_9
+#define LED3_GPIO_Port GPIOB
 
 /* USER CODE BEGIN Private defines */
 
