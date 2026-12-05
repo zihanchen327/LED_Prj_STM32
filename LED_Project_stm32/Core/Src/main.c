@@ -42,7 +42,7 @@ typedef enum
 /* USER CODE BEGIN PD */
 /* 8 路 ADC 采样配置（PA0~PA7），当前启用前 5 路 R/G/B/C/W，后 3 路屏蔽 */
 #define ADC_CH_COUNT              8U
-#define ADC_ACTIVE_CH_COUNT       5U      /* PA0~PA4 (R/G/B/C/W) 有效，PA5~PA7 屏蔽 */
+#define ADC_ACTIVE_CH_COUNT       8U      /* PA0~PA4 (R/G/B/C/W) 有效，PA5~PA7 屏蔽 */
 #define ADC_DMA_SAMPLES_PER_CH    16U     /* 每路缓存 16 点做滑动均值滤波 */
 #define ADC_UPDATE_PERIOD_MS      5U      /* 每 5ms 更新一次 ADC 滤波与换算 */
 
