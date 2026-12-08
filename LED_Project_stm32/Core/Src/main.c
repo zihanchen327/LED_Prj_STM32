@@ -57,7 +57,7 @@ typedef enum
 #define ADC_HYSTERESIS_LSB        4U      /* 迟滞防抖阈值(ADC 码值)，消除临界跳变 */
 
 /* ANSI E1.11 标准 DMX512 发送参数 */
-#define DMX_CHANNEL_TOTAL         512U      /* 512 = 标准满帧；串口调试时可临时改为 8U */
+#define DMX_CHANNEL_TOTAL         8U      /* 512 = 标准满帧；串口调试时可临时改为 8U */
 #define DMX_FRAME_SIZE            (1U + DMX_CHANNEL_TOTAL) /* [0]=0x00 起始码 + [1..512]通道 */
 #define DMX_BREAK_BAUDRATE        75000U  /* 发 0x00 产生 120us 低电平 Break + 26.7us 高电平 MAB */
 #define DMX_DATA_BAUDRATE         250000U /* 标准 DMX512 数据波特率 250kbps (8N2) */
